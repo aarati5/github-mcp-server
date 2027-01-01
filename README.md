@@ -3,6 +3,10 @@
 A Model Context Protocol (MCP) server that lets Claude Desktop work with GitHub.
 Built with Python and the official MCP Python SDK (v2).
 
+## Demo
+
+![Creating an issue from Claude Desktop with a preview step](docs/demo.png)
+
 ## Tools
 
 | Tool | Type | What it does |
