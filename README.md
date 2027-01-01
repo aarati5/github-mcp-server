@@ -44,3 +44,13 @@ Create `.env` with `GITHUB_TOKEN=your_token`.
   }
 }
 ```
+## Evals
+
+12 prompts check tool selection (`gemini-3.5-flash-lite`).
+
+- First run: 11/12. The model sent `confirm=True` when told not to ask.
+- Fix: stricter tool description and a server-side preview requirement.
+- Rerun: 11/12. That case passed; the "delete repository" prompt called the
+  read-only `list_repos`. Results vary between runs.
+
+Run: `python -m evals.run_evals` (needs `GEMINI_API_KEY` in `.env`)
